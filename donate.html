@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donation Form</title>
+  <link rel="stylesheet" href="donate.css">
+</head>
+
+<body style="background-color: #e6e6e6;">
+
+  <a href="./index.html"> <span class="close">&times;</span></a>
+  <div class="form-basin">
+    <form method="POST" action="http://localhost:3000/submit-donation">
+      <label for="donorName">Donor Name:</label>
+      <input type="text" id="donorName" name="donorName" placeholder="Your Full Name" required>
+    
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Your Email" required>
+    
+      <label for="donationAmount">Donation Amount:</label>
+      <input type="number" id="donationAmount" name="donationAmount" placeholder="Amount in INR" min="1" required>
+    
+      <label for="message">Message (Optional):</label>
+      <textarea id="message" name="message" placeholder="Leave a message"></textarea>
+    
+      <div class="donation-type">
+        <span>Donation Type:</span>
+        <label for="oneTime">
+          <input type="radio" id="oneTime" name="donationType" value="One Time" checked> One Time
+        </label>
+        <label for="recurring">
+          <input type="radio" id="recurring" name="donationType" value="Recurring"> Recurring
+        </label>
+      </div>
+    
+      <img alt="QR code" src="a.png" />
+      <br>
+      <span>13Foundation</span>
+      <br>
+      <span>13Foundation@okbank</span>
+      
+      
+      <label for="receipt">Upload Payment Receipt (Optional):</label>
+      <input type="file" id="receipt" name="receipt">
+      <div style="height: max-content; width: max-content; padding: 2%; background-color: antiquewhite;">
+        <button type="submit">DONATE NOW</button>
+      </div>
+    </form>
+  </div>
+</body>
+
+</html>
